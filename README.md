@@ -1,6 +1,6 @@
 # Awesome Drones with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 543,991 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,468 | 🐛 103 | 📅 2026-09-02
 
 This is a list of various resources related to drones, UAV's and quadcopters. It's an attempt to gather useful material in one place for everybody who wants to learn more about the field.
 
@@ -51,7 +51,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 
 ## Software and Libraries
 
-* [ArduPilot Mission Planner](https://github.com/ArduPilot/MissionPlanner) ⭐ 2,426 | 🐛 1,373 | 🌐 C# | 📅 2026-11-26 - Mission planner software.
+* [ArduPilot Mission Planner](https://github.com/ArduPilot/MissionPlanner) ⭐ 2,426 | 🐛 1,381 | 🌐 C# | 📅 2026-11-26 - Mission planner software.
 * [FPVTune](https://github.com/chugzb/betaflight-pid-autotuning) ⭐ 9 | 🐛 1 | 📅 2026-02-16 - Betaflight blackbox log analysis and PID tuning guidance.
 * [Paparazzi](http://wiki.paparazziuav.org/wiki/Main_Page) - Software suite for UAVs, including ground control and autopilot.
 * [QGroundControl](http://qgroundcontrol.com/) - Ground Control Station for PX4 and ArduPilot based UAVs.
@@ -78,10 +78,10 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 
 ### Firmware for Flight Controllers
 
-* [Ardupilot](https://github.com/ArduPilot/ardupilot) ⭐ 16,442 | 🐛 3,477 | 🌐 C++ | 📅 2026-11-27
-* [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) ⭐ 13,106 | 🐛 506 | 🌐 C++ | 📅 2026-11-27 - Rebranded to AutoPilot from Firmware
-* [Betaflight](https://github.com/betaflight/betaflight) ⭐ 11,842 | 🐛 222 | 🌐 C | 📅 2026-11-27 - Fork of Cleanflight.
-* [INAV](https://github.com/iNavFlight/inav) ⭐ 4,315 | 🐛 488 | 🌐 C | 📅 2026-11-27
+* [Ardupilot](https://github.com/ArduPilot/ardupilot) ⭐ 16,443 | 🐛 3,477 | 🌐 C++ | 📅 2026-11-28
+* [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) ⭐ 13,110 | 🐛 508 | 🌐 C++ | 📅 2026-11-29 - Rebranded to AutoPilot from Firmware
+* [Betaflight](https://github.com/betaflight/betaflight) ⭐ 11,845 | 🐛 229 | 🌐 C | 📅 2026-11-28 - Fork of Cleanflight.
+* [INAV](https://github.com/iNavFlight/inav) ⭐ 4,316 | 🐛 489 | 🌐 C | 📅 2026-11-28
 * [Cleanflight](https://github.com/cleanflight/cleanflight) ⭐ 2,735 | 🐛 3 | 🌐 C | 📅 2023-10-20 - :ghost: Fork of BaseFlight. Supports more FCs and has additional PID contollers.
 * [Open Source Rover Control Code](https://github.com/nasa-jpl/osr-rover-code) ⭐ 547 | 🐛 24 | 🌐 Python | 📅 2026-10-22 - Nasa JPL command firmware for the OSR.
 * [BaseFlight](https://github.com/multiwii/baseflight) ⭐ 533 | 🐛 23 | 🌐 C | 📅 2016-01-18 - :ghost:
@@ -97,9 +97,9 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 
 ### Libraries
 
-* [GoBot](https://github.com/hybridgroup/gobot) ⭐ 9,503 | 🐛 102 | 🌐 Go | 📅 2026-01-07 - Golang framework for robotics, drones, and the Internet of Things (IoT).
-* [MAVLink](https://github.com/mavlink/mavlink) ⭐ 2,482 | 🐛 102 | 🌐 Python | 📅 2026-11-27 - Micro Air Vehicle Message Marshalling Library.
-* [MAVROS](https://github.com/mavlink/mavros) ⭐ 1,260 | 🐛 21 | 🌐 C++ | 📅 2026-11-27 - MAVLink to ROS gateway with a proxy for Ground Control Station.
+* [GoBot](https://github.com/hybridgroup/gobot) ⭐ 9,501 | 🐛 102 | 🌐 Go | 📅 2026-01-07 - Golang framework for robotics, drones, and the Internet of Things (IoT).
+* [MAVLink](https://github.com/mavlink/mavlink) ⭐ 2,482 | 🐛 104 | 🌐 Python | 📅 2026-11-27 - Micro Air Vehicle Message Marshalling Library.
+* [MAVROS](https://github.com/mavlink/mavros) ⭐ 1,261 | 🐛 21 | 🌐 C++ | 📅 2026-11-27 - MAVLink to ROS gateway with a proxy for Ground Control Station.
 * [DJI Onboard SDK](https://github.com/dji-sdk/Onboard-SDK) ⭐ 995 | 🐛 77 | 🌐 C++ | 📅 2024-02-28 - The Onboard SDK allows you to connect to a supported DJI flight controller using a serial port (TTL UART).
 * [Libcyphal](https://github.com/OpenCyphal-Garage/libcyphal) ⭐ 328 | 🐛 21 | 🌐 C++ | 📅 2025-12-17 - Portable reference implementation of the Cyphal protocol stack in C++ for embedded systems and Linux. Formerly known as LibUAVCAN.
 
@@ -109,10 +109,10 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 
 ### Ground Control Stations
 
-* [QGroundControl](https://github.com/mavlink/qgroundcontrol) ⭐ 5,140 | 🐛 502 | 🌐 C++ | 📅 2026-11-28 - Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, Windows).
+* [QGroundControl](https://github.com/mavlink/qgroundcontrol) ⭐ 5,142 | 🐛 505 | 🌐 C++ | 📅 2026-11-29 - Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, Windows).
 * [Tower](https://github.com/DroidPlanner/Tower) ⭐ 632 | 🐛 152 | 🌐 Java | 📅 2022-02-19 - :ghost: Ground Control Station for Android Devices.
 * [Arduleader](https://github.com/geeksville/arduleader) ⭐ 141 | 🐛 135 | 🌐 Scala | 📅 2018-03-02 - :ghost: An android ground controller (and other things) for Mavlink/Arduplane.
-* [Argus](https://github.com/L-X-Yao/argus) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Open-source web-based ground control station for MAVLink drones. Runs in any browser with WebSerial direct USB support. ArduPilot production-tested, 10 languages.
+* [Argus](https://github.com/L-X-Yao/argus) ⭐ 3 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - Open-source web-based ground control station for MAVLink drones. Runs in any browser with WebSerial direct USB support. ArduPilot production-tested, 10 languages.
 * [MAVProxy](http://ardupilot.github.io/MAVProxy/) - A UAV ground station software package for MAVLink based systems.
 * [Ardupilot Mission Planner](https://ardupilot.org/planner/index.html) - A full-featured ground station application for the ArduPilot open source autopilot project.
 * [APM Planner 2](https://ardupilot.org/planner2/) - An open-source ground station application for MAVlink based autopilots including APM and PX4/Pixhawk that can be run on Windows, Mac OSX, and Linux.
@@ -144,7 +144,7 @@ This is a list of various resources related to drones, UAV's and quadcopters. It
 
 ### Drone Frames
 
-* [Source One by TBS](https://github.com/tbs-trappy/source_one) ⭐ 663 | 🐛 25 | 📅 2025-09-17 - Open Source freestyle FPV drone frame.
+* [Source One by TBS](https://github.com/tbs-trappy/source_one) ⭐ 664 | 🐛 25 | 📅 2025-09-17 - Open Source freestyle FPV drone frame.
 * [Source Two by TBS](https://github.com/ps915/source_two) ⭐ 104 | 🐛 3 | 📅 2021-12-19 - Open Source racing FPV drone frame.
 * [Source X by TBS](https://github.com/ps915/source_x) ⭐ 49 | 🐛 1 | 📅 2019-06-10 - Open Source giant racing drone frame.
 * [Source PodRacer](https://github.com/ps915/source_podracer) ⭐ 42 | 🐛 1 | 📅 2020-07-18 - Open source ultra-light drone frame.
@@ -251,8 +251,8 @@ List:
 
 ## Visual Localization
 
-* [Drone-Satellite-Ground Three Platiform Localization](https://github.com/layumi/University1652-Baseline) ⭐ 704 | 🐛 34 | 🌐 Python | 📅 2026-11-23
-* [Visual Localization Leaderboard](https://github.com/layumi/University1652-Baseline/tree/master/State-of-the-art) ⭐ 704 | 🐛 34 | 🌐 Python | 📅 2026-11-23
+* [Drone-Satellite-Ground Three Platiform Localization](https://github.com/layumi/University1652-Baseline) ⭐ 705 | 🐛 34 | 🌐 Python | 📅 2026-11-23
+* [Visual Localization Leaderboard](https://github.com/layumi/University1652-Baseline/tree/master/State-of-the-art) ⭐ 705 | 🐛 34 | 🌐 Python | 📅 2026-11-23
 * [ACM MM2023 Workshop: UAV in Multimedia](https://www.zdzheng.xyz/ACMMM2023Workshop/)
 
 ## License
@@ -265,4 +265,4 @@ To the extent possible under law, [Jaan Janesmae](https://jaan.janesmae.com) has
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
